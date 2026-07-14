@@ -1,4 +1,4 @@
-"# AI Driver Safety Monitoring System
+# AI Driver Safety Monitoring System
 
 ## Overview
 This project uses AI to monitor driver safety by detecting risks, providing voice alerts, and integrating weather awareness.
